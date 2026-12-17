@@ -10,7 +10,7 @@ The owner is not a coder: explain things in plain language and give step-by-step
 |---|---|---|---|
 | Home | `index.html` | `/` | Welcome box, announcement (links to Tour Dates), fav pic, email sign-up, music player (Webamp), social links, "Enter" button (links to Videos) |
 | Videos | `video.html` | `/video` | Announcement, 3 YouTube embeds (order from `links.txt`), "Gate Of Knowledge" button (Libertalia on Wikipedia), decorative GIFs |
-| Tour Dates | `tour.html` | `/tour` | "Swordes Tour 2026" box with ticket buttons, then a separate "Don't see ur city?" box (info icon) with the "notify me" email sign-up |
+| Tour Dates | `tour.html` | `/tour` | "Swordes Tour 2027" box with ticket buttons, then a separate "Don't see ur city?" box (info icon) with the "notify me" email sign-up |
 | Music | `music.html` | `/music` | "To listen is to understand." + buttons to streaming services + a GIF collage under them (lotus, chinesebuddha, buddha-montage, rainbow-buddha, om-tiny) |
 | Contact | `contact.html` | `/contact` | Booking emails (Europe / rest of world) + all other inquiries |
 
@@ -58,7 +58,7 @@ The owner is not a coder: explain things in plain language and give step-by-step
   - Older iPhones (before iOS 15) don't support `aspect-ratio`, so an `@supports not (aspect-ratio: 1)` fallback gives the box its shape with `padding-bottom: 50%`.
   - `chinesebuddha.gif` replaced `desert-buddha.gif`. That one was 1.35 MB and isn't used; its original is still in `assets/gifs`.
 - **Tour Dates page** (`tour.html`, `/tour`):
-  - **"Swordes Tour 2026" box:** the ticket buttons are always centered. On computers they're 470px wide, so "San Francisco (DJ set) 11/6" fits on one line. (That button was removed on Oct 28, 2026 and put back on Nov 5.) The "San Francisco 11/4" button was removed on Nov 5, 2026. The "Admit One" GIF floats at the left edge with `position: absolute`: 72px wide, 12px from the left on computers; 36px wide at the left edge on phones. On phones the buttons are `calc(100% - 84px)` wide, so they stay centered and the ticket never covers them. On very small phones (360px wide or less) the button text drops to 18px so the city names fit; only the "(DJ set)" one wraps.
+  - **"Swordes Tour 2027" box:** the ticket buttons are always centered. On computers they're 470px wide, so a long one like "San Francisco (DJ set) 11/6" fits on one line. Button names follow the pattern "City (DJ set) month/day". When shows change, update `links.txt` too, and keep the year in the box title matching the shows. The "Admit One" GIF floats at the left edge with `position: absolute`: 72px wide, 12px from the left on computers; 36px wide at the left edge on phones. On phones the buttons are `calc(100% - 84px)` wide, so they stay centered and the ticket never covers them. On very small phones (360px wide or less) the button text drops to 18px so the city names fit.
   - **"Don't see ur city?" box:** a separate gray box under the tour box, with the info icon. It holds the text "Enter ur email to be notified when new dates are announced." plus the Buttondown email sign-up ("Notify Me <3").
 - Must work on phones: no sideways scrolling, and boxes stack on narrow screens.
 - Otherwise, match the mockup as closely as possible.
