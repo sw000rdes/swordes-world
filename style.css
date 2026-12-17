@@ -815,4 +815,8 @@ a {
   .tour-body .button {
     font-size: 18px;
   }
+
+  .announcement-link {
+    font-size: 21px;
+  }
 }
